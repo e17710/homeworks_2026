@@ -1,0 +1,3 @@
+[submodule "Task5 and Task6/third_party/SEAL"]
+    path = Task5 and Task6/third_party/SEAL
+    url = https://github.com/microsoft/SEAL.git

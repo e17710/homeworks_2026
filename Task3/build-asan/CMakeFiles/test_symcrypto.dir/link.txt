@@ -1,0 +1,1 @@
+/usr/bin/cc -g -fsanitize=address,undefined CMakeFiles/test_symcrypto.dir/tests/test_symcrypto.c.o -o test_symcrypto  libsymcrypto.a 

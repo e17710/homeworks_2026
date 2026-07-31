@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/fhe_conv.dir/src/main.cpp.o -o fhe_conv  third_party/SEAL/lib/libseal-4.3.a 

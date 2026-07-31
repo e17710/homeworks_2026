@@ -1,0 +1,442 @@
+{
+  "kind": "transaction",
+  "summary": {
+    "version": 2,
+    "segwit": true,
+    "marker": 0,
+    "flag": 1,
+    "input_count": 1,
+    "inputs": [
+      {
+        "previous_txid": "1111111111111111111111111111111111111111111111111111111111111111",
+        "previous_vout": 0,
+        "script_sig_length": 0,
+        "script_sig": "",
+        "script_sig_asm": [],
+        "sequence": 4294967293,
+        "witness": [
+          "3045022100da9ace76a24796c0741ea1c44a4c02917af62b10cdb3a6ab90b431c4beb2e2f50220655bd43fbc362ea2f0d7e6666575c33e1a547476114d962a0844112fef86a23701",
+          "025cbdf0646e5db4eaa398f365f2ea7a0e3d419b7e0330e39ce92bddedcac4f9bc"
+        ]
+      }
+    ],
+    "output_count": 1,
+    "outputs": [
+      {
+        "index": 0,
+        "value_sats": 49000,
+        "script_pubkey_length": 22,
+        "script_pubkey": "00144444444444444444444444444444444444444444",
+        "script_type": "p2wpkh",
+        "script_pubkey_asm": [
+          {
+            "offset": 0,
+            "opcode": "0x00",
+            "name": "OP_0",
+            "raw": "00"
+          },
+          {
+            "offset": 1,
+            "opcode": "0x14",
+            "name": "PUSH_BYTES_20",
+            "push_size": 20,
+            "data": "4444444444444444444444444444444444444444",
+            "raw": "144444444444444444444444444444444444444444"
+          }
+        ]
+      }
+    ],
+    "locktime": 0,
+    "coinbase": false,
+    "offset": 0,
+    "size": 192,
+    "raw": "0200000000010111111111111111111111111111111111111111111111111111111111111111110000000000fdffffff0168bf000000000000160014444444444444444444444444444444444444444402483045022100da9ace76a24796c0741ea1c44a4c02917af62b10cdb3a6ab90b431c4beb2e2f50220655bd43fbc362ea2f0d7e6666575c33e1a547476114d962a0844112fef86a2370121025cbdf0646e5db4eaa398f365f2ea7a0e3d419b7e0330e39ce92bddedcac4f9bc00000000",
+    "stripped_size": 82,
+    "weight": 438,
+    "vsize": 110,
+    "txid": "3444534bf6d3cb692bdab07bdd4fec676e71967b1b4136fd11557c6622412ee7",
+    "wtxid": "ad5e4227819cb06af63e7914eb6a54af5df32143e1d3c329936a25834f7aadce",
+    "input_verification": [
+      {
+        "input_index": 0,
+        "script_type": "p2wpkh",
+        "status": "valid",
+        "signature_hash": "d3722b5326e47a60b3a3076370a8bb8464cf1675fbbeb32116e6a8c4ce07c69d",
+        "sighash_type": 1
+      }
+    ]
+  },
+  "byte_trace": [
+    {
+      "field": "transaction.version",
+      "offset": 0,
+      "length": 4,
+      "hex": "02000000",
+      "bits": [
+        "00000010",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "integer": 2,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.segwit_marker",
+      "offset": 4,
+      "length": 1,
+      "hex": "00",
+      "bits": [
+        "00000000"
+      ],
+      "integer": 0,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.segwit_flag",
+      "offset": 5,
+      "length": 1,
+      "hex": "01",
+      "bits": [
+        "00000001"
+      ],
+      "integer": 1,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.input_count",
+      "offset": 6,
+      "length": 1,
+      "hex": "01",
+      "bits": [
+        "00000001"
+      ],
+      "integer": 1,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.inputs[0].previous_txid",
+      "offset": 7,
+      "length": 32,
+      "hex": "1111111111111111111111111111111111111111111111111111111111111111",
+      "bits": [
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001",
+        "00010001"
+      ]
+    },
+    {
+      "field": "transaction.inputs[0].previous_vout",
+      "offset": 39,
+      "length": 4,
+      "hex": "00000000",
+      "bits": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "integer": 0,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.inputs[0].script_sig_length",
+      "offset": 43,
+      "length": 1,
+      "hex": "00",
+      "bits": [
+        "00000000"
+      ],
+      "integer": 0,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.inputs[0].script_sig",
+      "offset": 44,
+      "length": 0,
+      "hex": "",
+      "bits": []
+    },
+    {
+      "field": "transaction.inputs[0].sequence",
+      "offset": 44,
+      "length": 4,
+      "hex": "fdffffff",
+      "bits": [
+        "11111101",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "integer": 4294967293,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.output_count",
+      "offset": 48,
+      "length": 1,
+      "hex": "01",
+      "bits": [
+        "00000001"
+      ],
+      "integer": 1,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.outputs[0].value_sats",
+      "offset": 49,
+      "length": 8,
+      "hex": "68bf000000000000",
+      "bits": [
+        "01101000",
+        "10111111",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "integer": 49000,
+      "endian": "little"
+    },
+    {
+      "field": "transaction.outputs[0].script_pubkey_length",
+      "offset": 57,
+      "length": 1,
+      "hex": "16",
+      "bits": [
+        "00010110"
+      ],
+      "integer": 22,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.outputs[0].script_pubkey",
+      "offset": 58,
+      "length": 22,
+      "hex": "00144444444444444444444444444444444444444444",
+      "bits": [
+        "00000000",
+        "00010100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100",
+        "01000100"
+      ]
+    },
+    {
+      "field": "transaction.inputs[0].witness.item_count",
+      "offset": 80,
+      "length": 1,
+      "hex": "02",
+      "bits": [
+        "00000010"
+      ],
+      "integer": 2,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.inputs[0].witness[0].length",
+      "offset": 81,
+      "length": 1,
+      "hex": "48",
+      "bits": [
+        "01001000"
+      ],
+      "integer": 72,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.inputs[0].witness[0].data",
+      "offset": 82,
+      "length": 72,
+      "hex": "3045022100da9ace76a24796c0741ea1c44a4c02917af62b10cdb3a6ab90b431c4beb2e2f50220655bd43fbc362ea2f0d7e6666575c33e1a547476114d962a0844112fef86a23701",
+      "bits": [
+        "00110000",
+        "01000101",
+        "00000010",
+        "00100001",
+        "00000000",
+        "11011010",
+        "10011010",
+        "11001110",
+        "01110110",
+        "10100010",
+        "01000111",
+        "10010110",
+        "11000000",
+        "01110100",
+        "00011110",
+        "10100001",
+        "11000100",
+        "01001010",
+        "01001100",
+        "00000010",
+        "10010001",
+        "01111010",
+        "11110110",
+        "00101011",
+        "00010000",
+        "11001101",
+        "10110011",
+        "10100110",
+        "10101011",
+        "10010000",
+        "10110100",
+        "00110001",
+        "11000100",
+        "10111110",
+        "10110010",
+        "11100010",
+        "11110101",
+        "00000010",
+        "00100000",
+        "01100101",
+        "01011011",
+        "11010100",
+        "00111111",
+        "10111100",
+        "00110110",
+        "00101110",
+        "10100010",
+        "11110000",
+        "11010111",
+        "11100110",
+        "01100110",
+        "01100101",
+        "01110101",
+        "11000011",
+        "00111110",
+        "00011010",
+        "01010100",
+        "01110100",
+        "01110110",
+        "00010001",
+        "01001101",
+        "10010110",
+        "00101010",
+        "00001000",
+        "01000100",
+        "00010001",
+        "00101111",
+        "11101111",
+        "10000110",
+        "10100010",
+        "00110111",
+        "00000001"
+      ]
+    },
+    {
+      "field": "transaction.inputs[0].witness[1].length",
+      "offset": 154,
+      "length": 1,
+      "hex": "21",
+      "bits": [
+        "00100001"
+      ],
+      "integer": 33,
+      "encoding": "CompactSize"
+    },
+    {
+      "field": "transaction.inputs[0].witness[1].data",
+      "offset": 155,
+      "length": 33,
+      "hex": "025cbdf0646e5db4eaa398f365f2ea7a0e3d419b7e0330e39ce92bddedcac4f9bc",
+      "bits": [
+        "00000010",
+        "01011100",
+        "10111101",
+        "11110000",
+        "01100100",
+        "01101110",
+        "01011101",
+        "10110100",
+        "11101010",
+        "10100011",
+        "10011000",
+        "11110011",
+        "01100101",
+        "11110010",
+        "11101010",
+        "01111010",
+        "00001110",
+        "00111101",
+        "01000001",
+        "10011011",
+        "01111110",
+        "00000011",
+        "00110000",
+        "11100011",
+        "10011100",
+        "11101001",
+        "00101011",
+        "11011101",
+        "11101101",
+        "11001010",
+        "11000100",
+        "11111001",
+        "10111100"
+      ]
+    },
+    {
+      "field": "transaction.locktime",
+      "offset": 188,
+      "length": 4,
+      "hex": "00000000",
+      "bits": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "integer": 0,
+      "endian": "little"
+    }
+  ]
+}

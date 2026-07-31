@@ -1,0 +1,62 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <Authors>Microsoft Research</Authors>
+    <Company>Microsoft Corporation</Company>
+    <Copyright>© Microsoft Corporation. All rights reserved.</Copyright>
+    <Description>.NET wrapper examples for Microsoft SEAL</Description>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <OutputPath>/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/bin/dotnet/$(Configuration)</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(ProjectDir)../src/SEALNet.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="$([MSBuild]::IsOsPlatform(Windows))">
+    <SealcOutDir Condition="'$(Configuration)'=='Release'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/bin</SealcOutDir>
+    <SealcOutDir Condition="'$(Configuration)'=='Debug'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/bin</SealcOutDir>
+    <SealcOutDir Condition="'$(SealcOutDir)'==''">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/bin</SealcOutDir>
+    <SealcPattern>sealc.dll</SealcPattern>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="$([MSBuild]::IsOsPlatform(Linux))">
+    <SealcOutDir Condition="'$(Configuration)'=='Release'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcOutDir Condition="'$(Configuration)'=='Debug'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcOutDir Condition="'$(SealcOutDir)'==''">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcPattern>libsealc.so*</SealcPattern>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="$([MSBuild]::IsOsPlatform(OSX))">
+    <SealcOutDir Condition="'$(Configuration)'=='Release'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcOutDir Condition="'$(Configuration)'=='Debug'">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcOutDir Condition="'$(SealcOutDir)'==''">/home/e/桌面/main/Tasks/Task5 and Task6/build/third_party/SEAL/lib</SealcOutDir>
+    <SealcPattern>libsealc*.dylib</SealcPattern>
+  </PropertyGroup>
+
+  <!-- Portable separator for subdirectories -->
+  <PropertyGroup>
+    <DS>$([System.IO.Path]::DirectorySeparatorChar)</DS>
+  </PropertyGroup>
+
+  <!-- Include the native library -->
+  <ItemGroup>
+    <SEALCBinaryFiles Include="$(SealcOutDir)$(DS)$(SealcPattern)" />
+  </ItemGroup>
+
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Copy SourceFiles="@(SEALCBinaryFiles)" DestinationFolder="$(TargetDir)" />
+  </Target>
+
+  <ItemGroup>
+    <Compile Include="/home/e/桌面/main/Tasks/Task5 and Task6/third_party/SEAL/dotnet/examples/**/*.cs" />
+  </ItemGroup>
+</Project>

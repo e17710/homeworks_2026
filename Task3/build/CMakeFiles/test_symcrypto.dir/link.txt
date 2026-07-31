@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/test_symcrypto.dir/tests/test_symcrypto.c.o -o test_symcrypto  libsymcrypto.a 

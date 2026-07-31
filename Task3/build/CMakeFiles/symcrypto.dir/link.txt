@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsymcrypto.a CMakeFiles/symcrypto.dir/src/common.c.o CMakeFiles/symcrypto.dir/src/aes.c.o CMakeFiles/symcrypto.dir/src/sm4.c.o CMakeFiles/symcrypto.dir/src/gift128.c.o CMakeFiles/symcrypto.dir/src/twine.c.o CMakeFiles/symcrypto.dir/src/modes.c.o
+/usr/bin/ranlib libsymcrypto.a

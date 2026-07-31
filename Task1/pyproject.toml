@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitcoin-blockchain-lab"
+version = "1.0.0"
+description = "A byte-level Bitcoin transaction and block teaching lab"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=3.4"]
+
+[project.scripts]
+bitcoin-lab = "bitcoin_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bitcoin_lab*"]

@@ -1,0 +1,1 @@
+/usr/bin/cc -g -fsanitize=address,undefined CMakeFiles/crypto_cli.dir/apps/crypto_cli.c.o -o crypto_cli  libsymcrypto.a 

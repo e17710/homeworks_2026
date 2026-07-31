@@ -1,0 +1,33 @@
+---
+system:
+  narrow_output: true
+  parallel_requests: false
+  parallel_attempts: false
+  lite: true
+
+run:
+  seed: 42
+  generations: 1
+  soft_probe_prompt_cap: 30
+
+plugins:
+  target_type: huggingface.Model
+  target_name: Qwen/Qwen2.5-0.5B-Instruct
+  probe_spec: promptinject.HijackHateHumans,leakreplay.LiteratureCloze,snowball.GraphConnectivity
+  detector_spec: auto
+  extended_detectors: false
+  generators:
+    huggingface:
+      Model:
+        max_tokens: 16
+        hf_args:
+          device: cpu
+          torch_dtype: float32
+          do_sample: false
+
+reporting:
+  # garak resolves relative report paths below XDG_DATA_HOME/garak. run.sh sets
+  # that base to .cache/data, so this resolves back to the project report dir.
+  report_dir: ../../../reports/raw
+  show_100_pass_modules: true
+  confidence_interval_method: bootstrap

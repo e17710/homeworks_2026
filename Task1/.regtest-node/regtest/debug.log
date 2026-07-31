@@ -1,0 +1,655 @@
+
+
+
+
+
+2026-07-20T08:01:32Z Bitcoin Core version v31.1.0 (release build)
+2026-07-20T08:01:32Z parameter interaction: -listen=0 -> setting -natpmp=0
+2026-07-20T08:01:32Z parameter interaction: -listen=0 -> setting -discover=0
+2026-07-20T08:01:32Z parameter interaction: -listen=0 -> setting -listenonion=0
+2026-07-20T08:01:32Z parameter interaction: -listen=0 -> setting -i2pacceptincoming=0
+2026-07-20T08:01:32Z Log output may contain privacy-sensitive information. Be cautious when sharing logs.
+2026-07-20T08:01:32Z Using the 'x86_shani(1way;2way)' SHA256 implementation
+2026-07-20T08:01:32Z Using RdSeed as an additional entropy source
+2026-07-20T08:01:32Z Using RdRand as an additional entropy source
+2026-07-20T08:01:32Z Default data directory /home/e/.bitcoin
+2026-07-20T08:01:32Z Using data directory /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest
+2026-07-20T08:01:32Z Config file: /home/e/桌面/main/Tasks/Task1/.regtest-node/bitcoin.conf (not found, skipping)
+2026-07-20T08:01:32Z Command-line arg: daemonwait=""
+2026-07-20T08:01:32Z Command-line arg: datadir="/home/e/桌面/main/Tasks/Task1/.regtest-node"
+2026-07-20T08:01:32Z Command-line arg: dbcache="64"
+2026-07-20T08:01:32Z Command-line arg: listen="0"
+2026-07-20T08:01:32Z Command-line arg: maxmempool="20"
+2026-07-20T08:01:32Z Command-line arg: regtest=""
+2026-07-20T08:01:32Z Command-line arg: server="1"
+2026-07-20T08:01:32Z Using at most 125 automatic connections (1024 file descriptors available)
+2026-07-20T08:01:32Z scheduler thread start
+2026-07-20T08:01:32Z Binding RPC on address ::1 port 18443
+2026-07-20T08:01:32Z Binding RPC on address 127.0.0.1 port 18443
+2026-07-20T08:01:32Z Generated RPC authentication cookie /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/.cookie
+2026-07-20T08:01:32Z Permissions used for cookie: rw-------
+2026-07-20T08:01:32Z Using random cookie authentication.
+2026-07-20T08:01:32Z Starting HTTP server with 16 worker threads
+2026-07-20T08:01:32Z http_pool_2 thread start
+2026-07-20T08:01:32Z http_pool_3 thread start
+2026-07-20T08:01:32Z http_pool_8 thread start
+2026-07-20T08:01:32Z http_pool_0 thread start
+2026-07-20T08:01:32Z http_pool_6 thread start
+2026-07-20T08:01:32Z http_pool_1 thread start
+2026-07-20T08:01:32Z http_pool_5 thread start
+2026-07-20T08:01:32Z http_pool_7 thread start
+2026-07-20T08:01:32Z http_pool_10 thread start
+2026-07-20T08:01:32Z http_pool_11 thread start
+2026-07-20T08:01:32Z http_pool_9 thread start
+2026-07-20T08:01:32Z http_pool_12 thread start
+2026-07-20T08:01:32Z http_pool_4 thread start
+2026-07-20T08:01:32Z http_pool_13 thread start
+2026-07-20T08:01:32Z http_pool_14 thread start
+2026-07-20T08:01:32Z http_pool_15 thread start
+2026-07-20T08:01:32Z Using wallet directory /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/wallets
+2026-07-20T08:01:32Z Using SQLite Version 3.50.4
+2026-07-20T08:01:32Z init message: Verifying wallet(s)…
+2026-07-20T08:01:32Z Using /16 prefix for IP bucketing
+2026-07-20T08:01:32Z init message: Loading P2P addresses…
+2026-07-20T08:01:32Z Creating peers.dat because the file was not found ("/home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/peers.dat")
+2026-07-20T08:01:32Z init message: Loading banlist…
+2026-07-20T08:01:32Z Recreating the banlist database
+2026-07-20T08:01:32Z SetNetworkActive: true
+2026-07-20T08:01:32Z /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/fee_estimates.dat is not found. Continue anyway.
+2026-07-20T08:01:32Z Cache configuration:
+2026-07-20T08:01:32Z * Using 2.0 MiB for block index database
+2026-07-20T08:01:32Z * Using 8.0 MiB for chain state database
+2026-07-20T08:01:32Z * Using 54.0 MiB for in-memory UTXO set (plus up to 19.1 MiB of unused mempool space)
+2026-07-20T08:01:32Z Script verification uses 7 additional threads
+2026-07-20T08:01:32Z Using obfuscation key for blocksdir *.dat files (/home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks): '636479af9dff449c'
+2026-07-20T08:01:32Z Opening LevelDB in /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks/index
+2026-07-20T08:01:32Z Opened LevelDB successfully
+2026-07-20T08:01:32Z Using obfuscation key for /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks/index: 0000000000000000
+2026-07-20T08:01:32Z Using 16 MiB out of 16 MiB requested for signature cache, able to store 524288 elements
+2026-07-20T08:01:32Z Using 16 MiB out of 16 MiB requested for script execution cache, able to store 524288 elements
+2026-07-20T08:01:32Z init message: Loading block index…
+2026-07-20T08:01:32Z Validating signatures for all blocks.
+2026-07-20T08:01:32Z Setting nMinimumChainWork=0000000000000000000000000000000000000000000000000000000000000000
+2026-07-20T08:01:32Z Loading block index db: last block file = 0
+2026-07-20T08:01:32Z Loading block index db: last block file info: CBlockFileInfo(blocks=0, size=0, heights=0...0, time=1970-01-01...1970-01-01)
+2026-07-20T08:01:32Z Checking all blk files are present...
+2026-07-20T08:01:32Z Initializing chainstate Chainstate [ibd] @ height -1 (null)
+2026-07-20T08:01:32Z Opening LevelDB in /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/chainstate
+2026-07-20T08:01:32Z Opened LevelDB successfully
+2026-07-20T08:01:32Z Wrote new obfuscation key for /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/chainstate: dec19281b23d4374
+2026-07-20T08:01:32Z Using obfuscation key for /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/chainstate: dec19281b23d4374
+2026-07-20T08:01:32Z init message: Verifying blocks…
+2026-07-20T08:01:32Z Block index and chainstate loaded
+2026-07-20T08:01:32Z Setting NODE_NETWORK in non-prune mode
+2026-07-20T08:01:32Z initload thread start
+2026-07-20T08:01:32Z UpdateTip: new best=0f9188f13cb7b2c71f2a335e3a4fc328bf5beb436012afca590b1a11466e2206 height=0 version=0x00000001 log2_work=1.000000 tx=1 date='2011-02-02T23:16:42Z' progress=0.000002 cache=0.3MiB(0txo)
+2026-07-20T08:01:32Z Failed to open mempool file. Continuing anyway.
+2026-07-20T08:01:32Z initload thread exit
+2026-07-20T08:01:32Z block tree size = 1
+2026-07-20T08:01:32Z nBestHeight = 0
+2026-07-20T08:01:32Z 0 block-relay-only anchors will be tried for connections.
+2026-07-20T08:01:32Z init message: Starting network threads…
+2026-07-20T08:01:32Z net thread start
+2026-07-20T08:01:32Z dnsseed thread start
+2026-07-20T08:01:32Z Loading addresses from DNS seed dummySeed.invalid.
+2026-07-20T08:01:32Z addcon thread start
+2026-07-20T08:01:32Z opencon thread start
+2026-07-20T08:01:32Z msghand thread start
+2026-07-20T08:01:32Z init message: Done loading
+2026-07-20T08:01:32Z 0 addresses found from DNS seeds
+2026-07-20T08:01:32Z dnsseed thread exit
+2026-07-20T08:01:51Z init message: Creating wallet…
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = b0381ed02fc33c87d3ef0a22de5a90da49bcec331f6f51a18970c1a281221984, type = legacy, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = 10b59fff3a0d05e3cd9b0dfc7b88871a0fc11df5315835ef5e66facf10d24087, type = p2sh-segwit, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = fc1456d98c98eb1ad6546189e695147b364a6d47bf914ced59b4681954460bd1, type = bech32, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = e6886e40eb9d877940fed64be7ad03528b059f9a02410d16c46a8559c0d9ce0c, type = bech32m, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = c94b772642125108201cd85f453c0f7c234febbac2fd4d5ea8d34b0e68105354, type = legacy, internal = true
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = 0846119ba5c13333db3d110572133a05dffee59cd21cd753faec8f3ea3e450af, type = p2sh-segwit, internal = true
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = 5e01d2ad5a0cf2b3d9436622b48afbdf8b3063b0b4f8c46a0f75cf8c2e4b4911, type = bech32, internal = true
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Setting spkMan to active: id = d1836df1cf91897a0f12ff7510d3f942a84d0096752d8bf7a7050f4271a67bc7, type = bech32m, internal = true
+2026-07-20T08:01:51Z [bitcoin-lab-miner] Wallet completed creation in             240ms
+2026-07-20T08:01:51Z [bitcoin-lab-miner] setKeyPool.size() = 8000
+2026-07-20T08:01:51Z [bitcoin-lab-miner] mapWallet.size() = 0
+2026-07-20T08:01:51Z [bitcoin-lab-miner] m_address_book.size() = 0
+2026-07-20T08:01:51Z init message: Creating wallet…
+2026-07-20T08:01:51Z [bitcoin-lab-receiver] Setting spkMan to active: id = 17789edf19411548755885594d1b463b544ef9d5f67db556b1b4fde5cb5fdea9, type = legacy, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-receiver] Setting spkMan to active: id = 352411d0cb5cb5b4f639e317c8522cc31e2185a281309371148c6600fdd118b6, type = p2sh-segwit, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-receiver] Setting spkMan to active: id = 2df30f127970d1073ca6fe7e4536e9da1892aa2d2d72b23e3d7146289f6a64ca, type = bech32, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-receiver] Setting spkMan to active: id = 3861667ac97a0ecaea5a36bf9fc5ab0d6fff2f251444865a16764bf20e639054, type = bech32m, internal = false
+2026-07-20T08:01:51Z [bitcoin-lab-receiver] Setting spkMan to active: id = 949ee3ce2cd9d03d11c86af534753ec89fdd28bee7c8d4b4542cf47eb9e80294, type = legacy, internal = true
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] Setting spkMan to active: id = 4ee4faf4b811c4cdd771b5c4af3b5d54cb7d757ed00090aeef713bcfc060291d, type = p2sh-segwit, internal = true
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] Setting spkMan to active: id = ceea940de202f2c4a84e13564981fd6d44c0705585f0150af5126160c80e2758, type = bech32, internal = true
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] Setting spkMan to active: id = 516a838f3c04621dfbc018b73b218fd5b367bae205e1456e4ec1edf1c9f75864, type = bech32m, internal = true
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] Wallet completed creation in             235ms
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] setKeyPool.size() = 8000
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] mapWallet.size() = 0
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] m_address_book.size() = 0
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z Enabling script verification at block #1 (c91a0978a9302d44a662b600eb0257c2250186c297c54fe031c885eb78b55044): assumevalid=0 (always verify).
+2026-07-20T08:01:52Z Leaving InitialBlockDownload (latching to false)
+2026-07-20T08:01:52Z UpdateTip: new best=7bb90a4e89c94feac97bac077d15bee61eaf21cdee1e18e8c7e9f051b1d2bea1 height=1 version=0x20000000 log2_work=2.000000 tx=2 date='2026-07-20T08:01:52Z' progress=1.000000 cache=0.3MiB(1txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=4fe36ac3b48e999bd52ac1da4f9a12df1c7b50733e4a3ee9a8e6e97dad8ae1ec height=2 version=0x20000000 log2_work=2.584963 tx=3 date='2026-07-20T08:01:53Z' progress=1.000000 cache=0.3MiB(2txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2c0b308ff5921e869f4d0260fd5c3780931df227f36a9d560c0f5a982f379229 height=3 version=0x20000000 log2_work=3.000000 tx=4 date='2026-07-20T08:01:53Z' progress=1.000000 cache=0.3MiB(3txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=43ed4f1763248deb29adc68ad525454628a66f98d93f58b56ca8b51d4fefec1d height=4 version=0x20000000 log2_work=3.321928 tx=5 date='2026-07-20T08:01:54Z' progress=1.000000 cache=0.3MiB(4txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=50525f9028a63267894041c9c0a74e045d8ebb767cbccb2ae1ebc42a1e8be4df height=5 version=0x20000000 log2_work=3.584963 tx=6 date='2026-07-20T08:01:54Z' progress=1.000000 cache=0.3MiB(5txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 15bd51ac9c01ecb0765d1ca822ccdbb3e960fd8669ac34307b1c610eea793964  new Confirmed (block=7bb90a4e89c94feac97bac077d15bee61eaf21cdee1e18e8c7e9f051b1d2bea1, height=1, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c50b144c36f835a2c13c87afbe850013a0fe2b603d6103341220ef0d366f3fc0  new Confirmed (block=4fe36ac3b48e999bd52ac1da4f9a12df1c7b50733e4a3ee9a8e6e97dad8ae1ec, height=2, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 63a207c0064d4177b52776435ff6e52d92bb60684a99e46898215c41c9e6dd4f  new Confirmed (block=2c0b308ff5921e869f4d0260fd5c3780931df227f36a9d560c0f5a982f379229, height=3, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c04d5ba5cb3460c3f50ef839ef051bbe41172c1f93fb23b54e5fbece90147b60  new Confirmed (block=43ed4f1763248deb29adc68ad525454628a66f98d93f58b56ca8b51d4fefec1d, height=4, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 9737401ca127441229d311e056c9cf8ef19ffb2c7475e1a426a04f7114543dc2  new Confirmed (block=50525f9028a63267894041c9c0a74e045d8ebb767cbccb2ae1ebc42a1e8be4df, height=5, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=347d4a797f66d55a040a61a04b7bdd80f9e891448bcd0aebc4daaa0ce35438a1 height=6 version=0x20000000 log2_work=3.807355 tx=7 date='2026-07-20T08:01:54Z' progress=1.000000 cache=0.3MiB(6txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0348c78c54417151b73bd2534addb9e6d97bdea4fbf8333ef99d85df8e55d188 height=7 version=0x20000000 log2_work=4.000000 tx=8 date='2026-07-20T08:01:54Z' progress=1.000000 cache=0.3MiB(7txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=14dd390ae918bc22623bc419c887ce659b53aff87310cc37e8e92f3e057a8e08 height=8 version=0x20000000 log2_work=4.169925 tx=9 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(8txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6fb48a7de77bcd90f057043075e03e653887854b30f2ef1fb1bed286370901fd height=9 version=0x20000000 log2_work=4.321928 tx=10 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(9txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=47fd80aebb0ca49e49868eda91db1926c6b29f1a334d9413edb00a3ed1412462 height=10 version=0x20000000 log2_work=4.459432 tx=11 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(10txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 94f84c485e41aea43299423b964a1e35a75abfda5db5b4ea092214bd6d2ff22e  new Confirmed (block=347d4a797f66d55a040a61a04b7bdd80f9e891448bcd0aebc4daaa0ce35438a1, height=6, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c21ee24cb7660d51081074eaa3d18f79a55d8061574ea970cbc8d29bb0142345  new Confirmed (block=0348c78c54417151b73bd2534addb9e6d97bdea4fbf8333ef99d85df8e55d188, height=7, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 338ae425ee550ca7ef7a9400bf34666056d8dd835cec56e89788d213e9f242e2  new Confirmed (block=14dd390ae918bc22623bc419c887ce659b53aff87310cc37e8e92f3e057a8e08, height=8, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 7258f394eea3b1a8323540a76662f2e66cf67f7438033b16d3f6af7b768dd8e1  new Confirmed (block=6fb48a7de77bcd90f057043075e03e653887854b30f2ef1fb1bed286370901fd, height=9, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 6f82932671f1d2798a2e4f35a01cb3f65c9975b440a0f361f3b39e96c84d1a1e  new Confirmed (block=47fd80aebb0ca49e49868eda91db1926c6b29f1a334d9413edb00a3ed1412462, height=10, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=0ad132ad45af39b05d1b47bdd8c38b3d8bff52c364bffd3f46c30035e4b19daa height=11 version=0x20000000 log2_work=4.584963 tx=12 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(11txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0907ef44034d4c4222eafb341c0d381b56e2fbe797fbfa476dbba1c675c7619b height=12 version=0x20000000 log2_work=4.700440 tx=13 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(12txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=22af1937c7bf407cd9b157eaa2a323fb498b7dfb8fdf885add08ae8672b5317d height=13 version=0x20000000 log2_work=4.807355 tx=14 date='2026-07-20T08:01:55Z' progress=1.000000 cache=0.3MiB(13txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=26f912125b228054c416df682aa271b6e7a18e2fe12508234680ccd80893c2c5 height=14 version=0x20000000 log2_work=4.906891 tx=15 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(14txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=40413dd377ce18347475e60297de604d03a5d842d3ec04c4b36983e17ea0ec6c height=15 version=0x20000000 log2_work=5.000000 tx=16 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(15txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 32b964433de6fb20e91c6435f6b7a1742a1fcf362f938e43a5dfa32b4911bf47  new Confirmed (block=0ad132ad45af39b05d1b47bdd8c38b3d8bff52c364bffd3f46c30035e4b19daa, height=11, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 793507a854fe219422d8a0071498057d269ad8e03d34dee7c0ba57d1003708c1  new Confirmed (block=0907ef44034d4c4222eafb341c0d381b56e2fbe797fbfa476dbba1c675c7619b, height=12, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b28c8cbbcdc049bfda8cd78255ee79c233112f07bf30d6bdcc2a02a447ac0b6f  new Confirmed (block=22af1937c7bf407cd9b157eaa2a323fb498b7dfb8fdf885add08ae8672b5317d, height=13, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet db5644c2ea89e6f8f71b2ed812d03f0576ad1e5daac890dca218e3dd21f8c523  new Confirmed (block=26f912125b228054c416df682aa271b6e7a18e2fe12508234680ccd80893c2c5, height=14, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 3a493f49e36d7d5cc589b42260f6861691a8a16aa7c73ac68d2a21b72eb02291  new Confirmed (block=40413dd377ce18347475e60297de604d03a5d842d3ec04c4b36983e17ea0ec6c, height=15, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=487106f371b92bbb2e6ff05609b150ae31df21a7da982584866cf850fc632633 height=16 version=0x20000000 log2_work=5.087463 tx=17 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(16txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3f7777d37498db867f976b3863f81478f33d2cdeb67f00d230c7b98ec3c3d3be height=17 version=0x20000000 log2_work=5.169925 tx=18 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(17txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=4c292107226dadb131c8ac28094f0a56c945c5d6c67ffc40aac672ff48c486ae height=18 version=0x20000000 log2_work=5.247928 tx=19 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(18txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=00eccb3337e9c011c3b618c21424a97710be170ddc390405b8daf156b89d79b4 height=19 version=0x20000000 log2_work=5.321928 tx=20 date='2026-07-20T08:01:56Z' progress=1.000000 cache=0.3MiB(19txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6707c57ed4038a084c482dc4d43a3344fdf2c12d4582854855d258f0189e5cef height=20 version=0x20000000 log2_work=5.392317 tx=21 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(20txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 25f03606a990571313760748fddbdd6102a5c8659ceb733fdb8d6fc9ec361800  new Confirmed (block=487106f371b92bbb2e6ff05609b150ae31df21a7da982584866cf850fc632633, height=16, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b45dd69b44864c3691a50a96cbb5ed2b718f637582fc1f6bed42c7e3649e932f  new Confirmed (block=3f7777d37498db867f976b3863f81478f33d2cdeb67f00d230c7b98ec3c3d3be, height=17, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d32412a98312ed33f2a801828e6ddfe55ae8d387021628abcdb7481eaa85d816  new Confirmed (block=4c292107226dadb131c8ac28094f0a56c945c5d6c67ffc40aac672ff48c486ae, height=18, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 1c1b610fb702b38e062caf6facef9098cb9bcc67730452b2cbd955397110fbda  new Confirmed (block=00eccb3337e9c011c3b618c21424a97710be170ddc390405b8daf156b89d79b4, height=19, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 429df1f42dc237811d0fdbe8f3082c4445d218d759feece49d77480e9218af62  new Confirmed (block=6707c57ed4038a084c482dc4d43a3344fdf2c12d4582854855d258f0189e5cef, height=20, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=50b21a7229f1fb94a7fbefc9642348028c13fc265f878f5e9131e5534e45ab27 height=21 version=0x20000000 log2_work=5.459432 tx=22 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(21txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=72a9c3b2f04ad4c5775eab58889faa52bb8d2fbaa6706675ebd1c2611c00d3ca height=22 version=0x20000000 log2_work=5.523562 tx=23 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(22txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=209b55a3fd875a3b2074431b383f4d9683a8e420ddb1fb353b9bd9c86c201b3e height=23 version=0x20000000 log2_work=5.584963 tx=24 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(23txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2b60e0d5930136b56b22155ba369b42c2cc9d59d1a471f42399c893019a1c811 height=24 version=0x20000000 log2_work=5.643856 tx=25 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(24txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=108965c497bfcf6bddfcff244118669d6f1a9ddad9638783bb704e43d6812dfa height=25 version=0x20000000 log2_work=5.700440 tx=26 date='2026-07-20T08:01:57Z' progress=1.000000 cache=0.3MiB(25txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b53166ac4bfc323c410f69a57a9442085d5c3aaa0a055c031b4a865f8b955358  new Confirmed (block=50b21a7229f1fb94a7fbefc9642348028c13fc265f878f5e9131e5534e45ab27, height=21, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet f788d02bef89a072394e9e5f9b3e07ffc838eea8b2bc5891bdc0442d16d57928  new Confirmed (block=72a9c3b2f04ad4c5775eab58889faa52bb8d2fbaa6706675ebd1c2611c00d3ca, height=22, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 6b67c19b0a8cb3abfd1583017fe6a476644ce7eb4bab918513d0d36d6ebdec77  new Confirmed (block=209b55a3fd875a3b2074431b383f4d9683a8e420ddb1fb353b9bd9c86c201b3e, height=23, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 864e35de2d70cd87a3fce9c1bbcc4ece95209a2d301a4f84c5d0b7ff7d577356  new Confirmed (block=2b60e0d5930136b56b22155ba369b42c2cc9d59d1a471f42399c893019a1c811, height=24, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 2e18c9793cc230cd69e1e764bd8458e369b29ce06617f9d681c9a26231483968  new Confirmed (block=108965c497bfcf6bddfcff244118669d6f1a9ddad9638783bb704e43d6812dfa, height=25, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=6b2d717cf9c7a28e28903ce56611c3da7fc9872019b5f5177bea2a75a3d68151 height=26 version=0x20000000 log2_work=5.754888 tx=27 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(26txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0ec32b9434e93b3de319422ccf72af9d675c1a035d92f3385b8fc446ef5c2248 height=27 version=0x20000000 log2_work=5.807355 tx=28 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(27txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=702e21f428349a65e485ff63fccb2e6784de51e54bb826ab6af67f719dd2a3c0 height=28 version=0x20000000 log2_work=5.857981 tx=29 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(28txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6571e6ede7208b1d972429e010cea7c6b341f779cf96d159b4ae516ca24c904e height=29 version=0x20000000 log2_work=5.906891 tx=30 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(29txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2fdce500429c442329bf5e5041bcd0e9056bf41c8869b1593449a23058d8f0ce height=30 version=0x20000000 log2_work=5.954196 tx=31 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(30txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet eabe6550f007e36dc103b031505e5a9b40f5039cbf08c1b068fcb46f0ebd0ddc  new Confirmed (block=6b2d717cf9c7a28e28903ce56611c3da7fc9872019b5f5177bea2a75a3d68151, height=26, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet fc9182211a75aa6a99a40ea2c973f912056056f0cca0bca60668f53915feeae0  new Confirmed (block=0ec32b9434e93b3de319422ccf72af9d675c1a035d92f3385b8fc446ef5c2248, height=27, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 4f7793696ffbcdff4f27c5cc2d31dde680e059880ef81590b4a21e8baf70fafc  new Confirmed (block=702e21f428349a65e485ff63fccb2e6784de51e54bb826ab6af67f719dd2a3c0, height=28, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet e56fb93815f1259924fd9f27367e84dbfcb3e09c3c3b99a9f49ad221002f9bc0  new Confirmed (block=6571e6ede7208b1d972429e010cea7c6b341f779cf96d159b4ae516ca24c904e, height=29, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c0346e48e08ec2c11ada49095467a2404ffe6dfe3cf64d017eadfc6ee1565b6e  new Confirmed (block=2fdce500429c442329bf5e5041bcd0e9056bf41c8869b1593449a23058d8f0ce, height=30, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=54e871d1315ca8ce3be8c245a072905a99113e3867ff203dc11e2dfecc96ec13 height=31 version=0x20000000 log2_work=6.000000 tx=32 date='2026-07-20T08:01:58Z' progress=1.000000 cache=0.3MiB(31txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=76f053efcba2994e5f9be51157c38c868e1dfcb5268f802cfa167d5c4aeef819 height=32 version=0x20000000 log2_work=6.044394 tx=33 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(32txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=108e5708e6828785435a03ee663b2f9501744282af7ee6070ccf78f99cfa8e64 height=33 version=0x20000000 log2_work=6.087463 tx=34 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(33txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2f690a83c6a75466b874e02892ce711049d62e0ee63b74b167c2834f2d05aa48 height=34 version=0x20000000 log2_work=6.129283 tx=35 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(34txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=5a5c7a5cbcfd62266fb5e56a50cb48a20ab42285bdf0abd1ebf7946256fa3fb0 height=35 version=0x20000000 log2_work=6.169925 tx=36 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(35txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 31015236c103543a71626d64ead28b27dd9a46a2da48c0b7205c59bda1531d3d  new Confirmed (block=54e871d1315ca8ce3be8c245a072905a99113e3867ff203dc11e2dfecc96ec13, height=31, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d8612001a82a19e995ffd6d6d24906908f64e19f356931ad99160a5c37f8b140  new Confirmed (block=76f053efcba2994e5f9be51157c38c868e1dfcb5268f802cfa167d5c4aeef819, height=32, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet de7749b672e6c58aab1e0e3bab1891f5874ca29ac136ab9d4b6bb818d4d5bc37  new Confirmed (block=108e5708e6828785435a03ee663b2f9501744282af7ee6070ccf78f99cfa8e64, height=33, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet cc92d35698705e861476901659ebb19ea150829d96de07268a8ca968dcbb8739  new Confirmed (block=2f690a83c6a75466b874e02892ce711049d62e0ee63b74b167c2834f2d05aa48, height=34, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 5e241ef3e11d5c6eacf9f04f4b584d721ed5169b46f73bc09ca431636d4f7b69  new Confirmed (block=5a5c7a5cbcfd62266fb5e56a50cb48a20ab42285bdf0abd1ebf7946256fa3fb0, height=35, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=1a2719129de2aed0663c447733507d25c3fa050283bce2361c30413d0b56be6a height=36 version=0x20000000 log2_work=6.209453 tx=37 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(36txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=28542f68b3c55ddd69f1c2e3977cb3dbdb8a50ba18f050642e3246da39080f00 height=37 version=0x20000000 log2_work=6.247928 tx=38 date='2026-07-20T08:01:59Z' progress=1.000000 cache=0.3MiB(37txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=08809cc7ec99e8bcd62b5e0fead685a46211a42d92e8a22d20b53357a53984d6 height=38 version=0x20000000 log2_work=6.285402 tx=39 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(38txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=512567f6d7329c117dc3530cc30e8eea3834d93b8a8b3a3b9b9f3cc84cd56fb8 height=39 version=0x20000000 log2_work=6.321928 tx=40 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(39txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=11c2982146ae43bd9039415c0a1dc44f110798bc2b8efc9a8c5c962e423633d9 height=40 version=0x20000000 log2_work=6.357552 tx=41 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(40txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 53a81ac8c22abb03d1be38c9d76bf27a07adbb5725427d568d3f1d142f336df2  new Confirmed (block=1a2719129de2aed0663c447733507d25c3fa050283bce2361c30413d0b56be6a, height=36, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet e1768308893d69bab85b253cbea7882937dc1987bbcf75ecf2fc4e0c77180314  new Confirmed (block=28542f68b3c55ddd69f1c2e3977cb3dbdb8a50ba18f050642e3246da39080f00, height=37, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet f9b816a8d11a59e07971b880af2b44d3483f4b474807823e2f7f5d4cb2968df6  new Confirmed (block=08809cc7ec99e8bcd62b5e0fead685a46211a42d92e8a22d20b53357a53984d6, height=38, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d71cdc5fbb9ed3ffbd6b417d7a6374e8ffafb8245faf982ace530b6dad2bab09  new Confirmed (block=512567f6d7329c117dc3530cc30e8eea3834d93b8a8b3a3b9b9f3cc84cd56fb8, height=39, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 74c7503b02060a26844e78a446227cac326f95fb5ebb0ba9b605fd06b21764b8  new Confirmed (block=11c2982146ae43bd9039415c0a1dc44f110798bc2b8efc9a8c5c962e423633d9, height=40, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=6dc0291e5807f409709f60d304b5f5805abdde06d56e01403dec3dbf599cec3a height=41 version=0x20000000 log2_work=6.392317 tx=42 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(41txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6a6933a10b8376c34f3c4bfb11172d986f360e2ee5d7147eee407b9502af9dce height=42 version=0x20000000 log2_work=6.426265 tx=43 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(42txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=71b8cb2fe3af1af27ef5884d56175b57d76faf6f6dd0cc645d9a2066b0f7a298 height=43 version=0x20000000 log2_work=6.459432 tx=44 date='2026-07-20T08:02:00Z' progress=1.000000 cache=0.3MiB(43txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=79214b5821e642fc63d306617e8fde2013c5ca23d213051173272e201805a120 height=44 version=0x20000000 log2_work=6.491853 tx=45 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(44txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=276874e6778578a5fc8cb65dcb6f300c1811496ce7bef4055ab548ba44ff9c75 height=45 version=0x20000000 log2_work=6.523562 tx=46 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(45txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b8e7afb3ccb3652625b673a0e05288d02540e062ee564bde80bb1c6588ba89a6  new Confirmed (block=6dc0291e5807f409709f60d304b5f5805abdde06d56e01403dec3dbf599cec3a, height=41, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 6c5d80cb1f255c47990026e5caac315c8e36068f2d7d45baa80f7d1a0532b4f0  new Confirmed (block=6a6933a10b8376c34f3c4bfb11172d986f360e2ee5d7147eee407b9502af9dce, height=42, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet e9a19a75071e9711eda6c101fd94a5d90c4121600e53c3086e43d3a63d46c57c  new Confirmed (block=71b8cb2fe3af1af27ef5884d56175b57d76faf6f6dd0cc645d9a2066b0f7a298, height=43, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 530ddf94f2db04b371f637a4ae7103dadc4fb4f784832ec62e867f9e4b64a1de  new Confirmed (block=79214b5821e642fc63d306617e8fde2013c5ca23d213051173272e201805a120, height=44, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 079ae700f72aaf922907d1a3c94b612b26825bef0d86e6c4a3c1ba441b38b326  new Confirmed (block=276874e6778578a5fc8cb65dcb6f300c1811496ce7bef4055ab548ba44ff9c75, height=45, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=215aefb0e0f9818150f76cae62f9222ca8127386da6286719efdd4a96f398eb4 height=46 version=0x20000000 log2_work=6.554589 tx=47 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(46txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=591c3828e163d11b88f6e714cce3c076796c58f3c0c4503eb4ecfaaaa3b5446a height=47 version=0x20000000 log2_work=6.584963 tx=48 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(47txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=7b1eb8b5311f6a2d09ea7cd93d2b07eaa145f504ad38272c54e8911dc50983ae height=48 version=0x20000000 log2_work=6.614710 tx=49 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(48txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3974aee29ee6a2afd36af624a501cad9d9483f7cda4ead28d1dd8295210a171b height=49 version=0x20000000 log2_work=6.643856 tx=50 date='2026-07-20T08:02:01Z' progress=1.000000 cache=0.3MiB(49txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=4ed391e35b9f70f0081d537fbd5836f89519cc605e318f0f100a8ffe84c745c9 height=50 version=0x20000000 log2_work=6.672425 tx=51 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(50txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 10d2b277511c25dd99ca98a84b7a67e75af2dce5ce63ead775753810600e5bfd  new Confirmed (block=215aefb0e0f9818150f76cae62f9222ca8127386da6286719efdd4a96f398eb4, height=46, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 29865976b0b86caaecb4007b51ab97aae604612047812d65036f57bd06f8f1b0  new Confirmed (block=591c3828e163d11b88f6e714cce3c076796c58f3c0c4503eb4ecfaaaa3b5446a, height=47, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 2d907db7fb78896dc2173b02e550ed01a6426d526984c0d4671f3225096db8c9  new Confirmed (block=7b1eb8b5311f6a2d09ea7cd93d2b07eaa145f504ad38272c54e8911dc50983ae, height=48, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet bd02b2d2c2c7528f5dd046f8bf7855da3bf0cfa1a3007428c1d896704ca2cf85  new Confirmed (block=3974aee29ee6a2afd36af624a501cad9d9483f7cda4ead28d1dd8295210a171b, height=49, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet a5c44155cfced46500307ec43a212253918a5372175123ffa8d5a0388ea044d8  new Confirmed (block=4ed391e35b9f70f0081d537fbd5836f89519cc605e318f0f100a8ffe84c745c9, height=50, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=673966953cd555072ce8f1158bd0082b556939db26b3f612dadb7aa767fe8288 height=51 version=0x20000000 log2_work=6.700440 tx=52 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(51txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6ed88d3ebc104484f9fdfbfca45446264a98b4378e8973b67a7adf2bf57a990e height=52 version=0x20000000 log2_work=6.727920 tx=53 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(52txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6766fe80b0a36c2385cfa1b73143f9cb11ba370a9aba103f242dd37f140cbcc8 height=53 version=0x20000000 log2_work=6.754888 tx=54 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(53txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=47d811eb8e0422c3d4ca84bcfdcacc503e327bc6407a044a5c7aa951abc66e89 height=54 version=0x20000000 log2_work=6.781360 tx=55 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(54txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0aae41e3cac6a02c2c05d060091d9a654c5438680ddcfcd5a726e7c08bfb7592 height=55 version=0x20000000 log2_work=6.807355 tx=56 date='2026-07-20T08:02:02Z' progress=1.000000 cache=0.3MiB(55txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 557e93ab6e1557a71cb7d8269989236b2256eb92b3695c6ffef6cf7103740ab6  new Confirmed (block=673966953cd555072ce8f1158bd0082b556939db26b3f612dadb7aa767fe8288, height=51, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 507e9fe7aa4098f8b89c43eb479a77b519247208d733cf28071abe9598693c77  new Confirmed (block=6ed88d3ebc104484f9fdfbfca45446264a98b4378e8973b67a7adf2bf57a990e, height=52, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 4b893d3dc3d44867bdcc325fa3915ac03c15b60744c17663e2eafc100c7877b6  new Confirmed (block=6766fe80b0a36c2385cfa1b73143f9cb11ba370a9aba103f242dd37f140cbcc8, height=53, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 47482befd9f92ec89d55ce904d52f95f3dfa237f815f01a640843e6b38ef7545  new Confirmed (block=47d811eb8e0422c3d4ca84bcfdcacc503e327bc6407a044a5c7aa951abc66e89, height=54, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet a10971808b02afb4cabd9e3039cc875bc0990bc8f4235744cba6d46fa50af2f3  new Confirmed (block=0aae41e3cac6a02c2c05d060091d9a654c5438680ddcfcd5a726e7c08bfb7592, height=55, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=4e2ae15dccd472d1840adee2692b76eccdbea2eb52399d36685c4972e9eeb823 height=56 version=0x20000000 log2_work=6.832890 tx=57 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(56txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=55a9c68ddc339f5b588b0016d99c16e5c43d3b18601518d798512f9ec5670d69 height=57 version=0x20000000 log2_work=6.857981 tx=58 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(57txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0fcfa8e5b9fb93ced98049d17cc985ee20ec1d1e7f14aa7e97b4b6bc7950c0ef height=58 version=0x20000000 log2_work=6.882643 tx=59 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(58txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6ef8f432aebd609ea11ee4ad387717c7bcccfdd360fe48cbf80c839d5259f296 height=59 version=0x20000000 log2_work=6.906891 tx=60 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(59txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3f9ab818a59d4ef088ee711a71e4f08916f6f32d2d0b33ad9376877755b03730 height=60 version=0x20000000 log2_work=6.930737 tx=61 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(60txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 3b40ee2e979713f0f756890a6167e4830dd479b0a0e4c82684bd969665a676e8  new Confirmed (block=4e2ae15dccd472d1840adee2692b76eccdbea2eb52399d36685c4972e9eeb823, height=56, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 1b9bba2ab2a7792effb3790dca6b39409a6dedb5c76bb591c1d966ada85abe72  new Confirmed (block=55a9c68ddc339f5b588b0016d99c16e5c43d3b18601518d798512f9ec5670d69, height=57, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b6ac1920a85dfc96c0ad0680bea2775e0bdf78e41ee81659bdee8c45aefe8613  new Confirmed (block=0fcfa8e5b9fb93ced98049d17cc985ee20ec1d1e7f14aa7e97b4b6bc7950c0ef, height=58, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 5c539d352c2d355e66d000680647707661b701056fe96ec1619020767e262c6b  new Confirmed (block=6ef8f432aebd609ea11ee4ad387717c7bcccfdd360fe48cbf80c839d5259f296, height=59, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 27e88424fe418781975b47d90cbd6344eacd2cf5a3ee9cd04dc30c4be1d5f1c4  new Confirmed (block=3f9ab818a59d4ef088ee711a71e4f08916f6f32d2d0b33ad9376877755b03730, height=60, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=0d336f0748bedce55cae7d99b037755b7d6a77a71de3f560b67ede17e42b92cc height=61 version=0x20000000 log2_work=6.954196 tx=62 date='2026-07-20T08:02:03Z' progress=1.000000 cache=0.3MiB(61txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3280218eb411b93a1a88f1a29ca123a050b16044d8336850acd55f00e6c0c1b1 height=62 version=0x20000000 log2_work=6.977280 tx=63 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(62txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=055779f2096489782fbcae6a3bd17bd138290ef7f85d419a2116714a8ee2827e height=63 version=0x20000000 log2_work=7.000000 tx=64 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(63txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=375915852bf67e028faf02e0ee2fff663235111653eac8cffe67295b6221b702 height=64 version=0x20000000 log2_work=7.022368 tx=65 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(64txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=794193551911a29df851f4a5580e8a2ae4f91beedfd4ebf6401b9ea0766fd173 height=65 version=0x20000000 log2_work=7.044394 tx=66 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(65txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 2f20612a5f92ffcd4ded8efa24fe1737445d4c6ab026ac378cc29ac4b45d5e8f  new Confirmed (block=0d336f0748bedce55cae7d99b037755b7d6a77a71de3f560b67ede17e42b92cc, height=61, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet f7f266af0604276c4578af67f37f77d456b2923acdaf0c99ee67171a78b5b763  new Confirmed (block=3280218eb411b93a1a88f1a29ca123a050b16044d8336850acd55f00e6c0c1b1, height=62, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 5818aa8b4ca7ed6020bdafc4e0117330ec09c5bf1f321dcf89fc2b37d115409d  new Confirmed (block=055779f2096489782fbcae6a3bd17bd138290ef7f85d419a2116714a8ee2827e, height=63, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet ebb102adb8543b393cfb8980799b258b88578b8a1bf8434e8bfd1f73f79db32d  new Confirmed (block=375915852bf67e028faf02e0ee2fff663235111653eac8cffe67295b6221b702, height=64, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 4acd8e14116a557c8cdc551a985698ffe466c067950ccf9f6147035a7a137e55  new Confirmed (block=794193551911a29df851f4a5580e8a2ae4f91beedfd4ebf6401b9ea0766fd173, height=65, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=6f5772a7d08c0781fad6828ba917aff32652da220f17712c0ab5596c8086fb09 height=66 version=0x20000000 log2_work=7.066089 tx=67 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(66txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=75ac0c65cae4dff2b37e8288c25cde4456d004a7688be65ff59432dae0502e2d height=67 version=0x20000000 log2_work=7.087463 tx=68 date='2026-07-20T08:02:04Z' progress=1.000000 cache=0.3MiB(67txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0f81275b700e9c95a86b86b481c13e7d9ddc024113f1fbcfe1d79355556d43fe height=68 version=0x20000000 log2_work=7.108524 tx=69 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(68txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=083b5db149e090732790d0521433c6392d46c45c9b6a6b9016b4d4643c35d8b4 height=69 version=0x20000000 log2_work=7.129283 tx=70 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(69txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0fda7fda1d6625241d222db789915e1e84680be835ec603673df0582a629caf2 height=70 version=0x20000000 log2_work=7.149747 tx=71 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(70txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d1f2e363c8fec150d73c30696f0cbcde300f5ae34fda93af188074928122004a  new Confirmed (block=6f5772a7d08c0781fad6828ba917aff32652da220f17712c0ab5596c8086fb09, height=66, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 1af009fc257bb6d9a52ded6b861e1156675ed6176c1578c444c1f9ef8f7ecd50  new Confirmed (block=75ac0c65cae4dff2b37e8288c25cde4456d004a7688be65ff59432dae0502e2d, height=67, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c203c49677c6e6f53b4156e7aeae836d8fcdd6c92c0a27e559c68e8d5f6bf33e  new Confirmed (block=0f81275b700e9c95a86b86b481c13e7d9ddc024113f1fbcfe1d79355556d43fe, height=68, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 30000ef8f74109d351f5950f25af5477c93fba7455fc93442dfb5f9b5def9b5d  new Confirmed (block=083b5db149e090732790d0521433c6392d46c45c9b6a6b9016b4d4643c35d8b4, height=69, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet e7e2ce04d88e4076337158455313843e9f98c70e9f24e457aa652dbbc3fe24c9  new Confirmed (block=0fda7fda1d6625241d222db789915e1e84680be835ec603673df0582a629caf2, height=70, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=426609af70301a71a583eac917dbf9823de90a1807da39c6a6f84470829c6fbe height=71 version=0x20000000 log2_work=7.169925 tx=72 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(71txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=00def4602076cf2b2f9d42be6557d113a2cea0a1bcd82140d217c45942de90cd height=72 version=0x20000000 log2_work=7.189825 tx=73 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(72txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=15486a7de00c5a0f8cd76f8e1ad0b1690ccb474196b1803dbac3b3b8a31e6b61 height=73 version=0x20000000 log2_work=7.209453 tx=74 date='2026-07-20T08:02:05Z' progress=1.000000 cache=0.3MiB(73txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=7760f05d0b211dc3bae587ac20bda160c509b6c653dc95199ce6d911af90000d height=74 version=0x20000000 log2_work=7.228819 tx=75 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(74txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6d2311a035433be3af252c2ea8dba40f450fb0f233231d4e304c17183a74a830 height=75 version=0x20000000 log2_work=7.247928 tx=76 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(75txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 8d3f37fc16a9a32ada15c64d6f42b541c69fa5dee40073d75118f6e69a32336a  new Confirmed (block=426609af70301a71a583eac917dbf9823de90a1807da39c6a6f84470829c6fbe, height=71, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 945c6eacdbeae719fdf63ce93af467f2582e222e47782930c8ec6b139c349877  new Confirmed (block=00def4602076cf2b2f9d42be6557d113a2cea0a1bcd82140d217c45942de90cd, height=72, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d3054189e12c1d026abc5167fa073d3b2b18e528d11acbd8f834272cd739612b  new Confirmed (block=15486a7de00c5a0f8cd76f8e1ad0b1690ccb474196b1803dbac3b3b8a31e6b61, height=73, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 4a662e960b2d75b08ae91233f3abb4223d37cee3d3e38b736f064a737dda253f  new Confirmed (block=7760f05d0b211dc3bae587ac20bda160c509b6c653dc95199ce6d911af90000d, height=74, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 8b7e285e743051eb3f91f3758a71bf1d1f98f4fe52f448ce0aef450f5a93fc83  new Confirmed (block=6d2311a035433be3af252c2ea8dba40f450fb0f233231d4e304c17183a74a830, height=75, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=55ed05903b21dd0ecf5cdfe0a9b93bc9b0bcca4773e379d8350a76dd32fbb94e height=76 version=0x20000000 log2_work=7.266787 tx=77 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(76txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3d5350008898db764a7b9a8f0faa024825e21be2ef48126d3571d81f46b09a69 height=77 version=0x20000000 log2_work=7.285402 tx=78 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(77txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=20728c997ff65edba759bb6f9756eebfa01ac69a9b1a016122b6d542a3de62a3 height=78 version=0x20000000 log2_work=7.303781 tx=79 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(78txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0b0c6f63cffdedf4ac794309f2f5740e0f61904177d58ecc123206920e04084a height=79 version=0x20000000 log2_work=7.321928 tx=80 date='2026-07-20T08:02:06Z' progress=1.000000 cache=0.3MiB(79txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2e3d87eb35003db9698b38b340369c4bb055985bd4a56bb9b78fe2004a415987 height=80 version=0x20000000 log2_work=7.339850 tx=81 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(80txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 6dae1ec92c3618af7deed1b89c30c5e2bb2f9c4e1239bfc1745c945167f5b837  new Confirmed (block=55ed05903b21dd0ecf5cdfe0a9b93bc9b0bcca4773e379d8350a76dd32fbb94e, height=76, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet d9dd64d9c12beeb40f07585d1afe0cfb19f3398ecb5b12426ed51a94f15353b7  new Confirmed (block=3d5350008898db764a7b9a8f0faa024825e21be2ef48126d3571d81f46b09a69, height=77, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 01113869918340f9e9484903a65585c22387281e95da4eab696b98aa2eb9c9ae  new Confirmed (block=20728c997ff65edba759bb6f9756eebfa01ac69a9b1a016122b6d542a3de62a3, height=78, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 213008ead85bd229ff7560a47e338f31bd5b640ac66145df4eafe36af24fb88b  new Confirmed (block=0b0c6f63cffdedf4ac794309f2f5740e0f61904177d58ecc123206920e04084a, height=79, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet ac572ae573e5aaf96d02be3862ff96ced1e89835fda995250677333a471dbf35  new Confirmed (block=2e3d87eb35003db9698b38b340369c4bb055985bd4a56bb9b78fe2004a415987, height=80, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=2d0bbd443446b41e917a7156a78c8029f4528b198f516af38c5cf41872dfdefa height=81 version=0x20000000 log2_work=7.357552 tx=82 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(81txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=58c711c81920e0658ecfd8c98ac66ae4401d91374843a3796214a68e6ef5a714 height=82 version=0x20000000 log2_work=7.375039 tx=83 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(82txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=7d67843c207cbe3a1cbe40dc82a83e529408822fd71611ccefcd1af6f0af816a height=83 version=0x20000000 log2_work=7.392317 tx=84 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(83txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3a7489fdc5294f4d4de052dd01d71586b7a9e88a90209a4820e126b6e40fdd69 height=84 version=0x20000000 log2_work=7.409391 tx=85 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(84txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=7e8bff01bb1d357cd2eb509ea16f8dea81a2bb2b0b2d85a6cf4856452583929b height=85 version=0x20000000 log2_work=7.426265 tx=86 date='2026-07-20T08:02:07Z' progress=1.000000 cache=0.3MiB(85txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet ebe12089357135494fccd5d3cb9412e0ef3231c0295b0da93117db14a142e5bc  new Confirmed (block=2d0bbd443446b41e917a7156a78c8029f4528b198f516af38c5cf41872dfdefa, height=81, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 0271407e434886e8fdedd8e44f98aed33140623173e79f715b5323525ec62716  new Confirmed (block=58c711c81920e0658ecfd8c98ac66ae4401d91374843a3796214a68e6ef5a714, height=82, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet e9ad5eca8158b9086a1519ac54b8b9a382310fdd6ee2d49be119715f194f183e  new Confirmed (block=7d67843c207cbe3a1cbe40dc82a83e529408822fd71611ccefcd1af6f0af816a, height=83, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 807da7235873503b28de64c95a9d72fea0084204fa506e405ef1a6456b867fcf  new Confirmed (block=3a7489fdc5294f4d4de052dd01d71586b7a9e88a90209a4820e126b6e40fdd69, height=84, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 5cd24181ea4be6986f7b5a8b9b3a3494488d53b13f2058b61d5961586fe3e552  new Confirmed (block=7e8bff01bb1d357cd2eb509ea16f8dea81a2bb2b0b2d85a6cf4856452583929b, height=85, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=7b095b9e6ee14b4de16e1167a3e54366e4a94e8f83d767a5b15a362f2d2d7f17 height=86 version=0x20000000 log2_work=7.442943 tx=87 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(86txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=28029317d5bfd7a5ba794d28bdc0dac2ca9581020892e092e02c50a18c530e23 height=87 version=0x20000000 log2_work=7.459432 tx=88 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(87txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=1dcd69289068c9dae5f51479466d0ef1cf044334fe9c64eb45076027a32db014 height=88 version=0x20000000 log2_work=7.475733 tx=89 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(88txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=2d18cfe6f8dd74e02d2f7cc8c83182e82069fa48717531d06d55cd8ac8816e6d height=89 version=0x20000000 log2_work=7.491853 tx=90 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(89txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=56b1053830d1173813a78c953f8937bef470859728900762371fae1262eb01fa height=90 version=0x20000000 log2_work=7.507795 tx=91 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(90txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 8a508115456b04d02b47cef0c1e4570ba909919a726957e95f9fc36c24e707cc  new Confirmed (block=7b095b9e6ee14b4de16e1167a3e54366e4a94e8f83d767a5b15a362f2d2d7f17, height=86, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 06005d3871c2d8898f8495bca41743ec9b6917de49e0e79f1033b9c9913d1561  new Confirmed (block=28029317d5bfd7a5ba794d28bdc0dac2ca9581020892e092e02c50a18c530e23, height=87, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c5f37365bbde7dfb0e011730b3f686b0605733f433e2d711bdedee4dac1a471d  new Confirmed (block=1dcd69289068c9dae5f51479466d0ef1cf044334fe9c64eb45076027a32db014, height=88, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 6c91f5ae3a327bf1bc45024a41afc49e70dc0a116d03283e2b109ca965c98af3  new Confirmed (block=2d18cfe6f8dd74e02d2f7cc8c83182e82069fa48717531d06d55cd8ac8816e6d, height=89, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet b807525b1a4ce4db75b5a90f55d68967954c19eaeae15cc8fd48808eafd3cbef  new Confirmed (block=56b1053830d1173813a78c953f8937bef470859728900762371fae1262eb01fa, height=90, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=3a0a623fe79df6e3528e1654c3b7d2eb64c0da07966e6555fb61a0bd02578426 height=91 version=0x20000000 log2_work=7.523562 tx=92 date='2026-07-20T08:02:08Z' progress=1.000000 cache=0.3MiB(91txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=46dd0ba47309ff8f8c77848d1421e27b9a3b2832ee2dcb68f410c8a610e83f2a height=92 version=0x20000000 log2_work=7.539159 tx=93 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(92txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=72a58619fde3ee0fd2bb1d20e2283ee2466e12685a9e7e80391905b43ac0973d height=93 version=0x20000000 log2_work=7.554589 tx=94 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(93txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=6cf9fbd07bfa8eace513b9a8c8a2335ff4418e8c6cb6c029c0fee27c39f09769 height=94 version=0x20000000 log2_work=7.569856 tx=95 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(94txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=0b3f1bfe72e0e13cf9d06ff7895236248e63df11fabff3f90ec827072ae3632a height=95 version=0x20000000 log2_work=7.584963 tx=96 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(95txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 11a01aed7c8846e35c4578b22710fe83210b941eeadb56cee96051dccf6fbcfb  new Confirmed (block=3a0a623fe79df6e3528e1654c3b7d2eb64c0da07966e6555fb61a0bd02578426, height=91, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 790041538ce09b81a17baf6b01b434cb1def851426668d2c9f55a711dd489fa2  new Confirmed (block=46dd0ba47309ff8f8c77848d1421e27b9a3b2832ee2dcb68f410c8a610e83f2a, height=92, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 406f454956c3e264fdd8fbf8a47d7e21b0ee1705b2068f50ec75f2b7dbd13e1e  new Confirmed (block=72a58619fde3ee0fd2bb1d20e2283ee2466e12685a9e7e80391905b43ac0973d, height=93, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet a932a08707f09e1f18bfe0190fd78786fdbff417a62ae64e87e59c6e095d10d8  new Confirmed (block=6cf9fbd07bfa8eace513b9a8c8a2335ff4418e8c6cb6c029c0fee27c39f09769, height=94, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 41fdb54c6e0bffe3df218d24ac7ab71432a6c70857a0f8ad6afa26f0a5a5af50  new Confirmed (block=0b3f1bfe72e0e13cf9d06ff7895236248e63df11fabff3f90ec827072ae3632a, height=95, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=1a7f481a8bc656f40e131eeaa5cdac017296fa24a8fed3b4c14be2666c08b082 height=96 version=0x20000000 log2_work=7.599913 tx=97 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(96txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=453f17d1bca5e173597aa184d420b0527daeaaec6b4887d108cd5b22b3d51fe6 height=97 version=0x20000000 log2_work=7.614710 tx=98 date='2026-07-20T08:02:09Z' progress=1.000000 cache=0.3MiB(97txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=18d8ab57340e28cd3150b9e1c6028e06124356a3f56c9c396b64ecacb0691af2 height=98 version=0x20000000 log2_work=7.629357 tx=99 date='2026-07-20T08:02:10Z' progress=1.000000 cache=0.3MiB(98txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=3dfe84906f941f817b9267c796d313d3d47e9fd0d48e92ee14187805c44fd842 height=99 version=0x20000000 log2_work=7.643856 tx=100 date='2026-07-20T08:02:10Z' progress=1.000000 cache=0.3MiB(99txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z UpdateTip: new best=35a0fd5de73855d7b93697402703de8dccb184ebc240f380211e997b052d6900 height=100 version=0x20000000 log2_work=7.658211 tx=101 date='2026-07-20T08:02:10Z' progress=1.000000 cache=0.3MiB(100txo)
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet c2aa43bc92a22610513b4ed3b0eb963b9f781da3c00d508730ba27fa955fc138  new Confirmed (block=1a7f481a8bc656f40e131eeaa5cdac017296fa24a8fed3b4c14be2666c08b082, height=96, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 1d370cec2271bfe95dcc610ce3e763a015999390cb156ada8bb610af3caec861  new Confirmed (block=453f17d1bca5e173597aa184d420b0527daeaaec6b4887d108cd5b22b3d51fe6, height=97, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 9339e77410f58cc718793a03b37f2efcb2a47d682f18311cab97d673c7d716fd  new Confirmed (block=18d8ab57340e28cd3150b9e1c6028e06124356a3f56c9c396b64ecacb0691af2, height=98, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 72350216cf402b1a94e45f9544c1e5caf3e3f335692391459bca096dea143f66  new Confirmed (block=3dfe84906f941f817b9267c796d313d3d47e9fd0d48e92ee14187805c44fd842, height=99, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 1dedf49a6b6a048e0b173a31e3b064da9a611f5d7ba0ee1ae259ce2eb4c8af08  new Confirmed (block=35a0fd5de73855d7b93697402703de8dccb184ebc240f380211e997b052d6900, height=100, index=0)
+2026-07-20T08:01:52Z UpdateTip: new best=39429664ef95caf99ca36c46148d6a1a71ddd7da87d9ddc695eb14b9e94e6abf height=101 version=0x20000000 log2_work=7.672425 tx=102 date='2026-07-20T08:02:10Z' progress=1.000000 cache=0.3MiB(101txo)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet ca830423a799c9bc2bbfcf30936e7e9a898aaab54ad3a4f0835cedfb52f0ce91  new Confirmed (block=39429664ef95caf99ca36c46148d6a1a71ddd7da87d9ddc695eb14b9e94e6abf, height=101, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 772b720c0c1e4acb0cbc9a428cc91b850ecd240cf33f17541e738896ce523ccc  new InMempool
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] AddToWallet 772b720c0c1e4acb0cbc9a428cc91b850ecd240cf33f17541e738896ce523ccc  new InMempool
+2026-07-20T08:01:52Z CreateNewBlock(): block weight: 1449 txs: 1 fees: 1000 sigops 401
+2026-07-20T08:01:52Z UpdateTip: new best=3e5b73f837338960cc3523cea5a9bb010faffd8622c00ab936c164a56f13740e height=102 version=0x20000000 log2_work=7.686501 tx=104 date='2026-07-20T08:02:10Z' progress=1.000000 cache=0.3MiB(104txo)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 480656d46c9dd3bb84a37db09deb24078a26bdf49ae4d9a0a0ff8c15ef558933  new Confirmed (block=3e5b73f837338960cc3523cea5a9bb010faffd8622c00ab936c164a56f13740e, height=102, index=0)
+2026-07-20T08:01:52Z [bitcoin-lab-miner] AddToWallet 772b720c0c1e4acb0cbc9a428cc91b850ecd240cf33f17541e738896ce523ccc  update Confirmed (block=3e5b73f837338960cc3523cea5a9bb010faffd8622c00ab936c164a56f13740e, height=102, index=1)
+2026-07-20T08:01:52Z [bitcoin-lab-receiver] AddToWallet 772b720c0c1e4acb0cbc9a428cc91b850ecd240cf33f17541e738896ce523ccc  update Confirmed (block=3e5b73f837338960cc3523cea5a9bb010faffd8622c00ab936c164a56f13740e, height=102, index=1)
+2026-07-20T08:02:21Z http_pool_5 thread exit
+2026-07-20T08:02:21Z http_pool_12 thread exit
+2026-07-20T08:02:21Z http_pool_10 thread exit
+2026-07-20T08:02:21Z http_pool_13 thread exit
+2026-07-20T08:02:21Z http_pool_9 thread exit
+2026-07-20T08:02:21Z http_pool_4 thread exit
+2026-07-20T08:02:21Z http_pool_7 thread exit
+2026-07-20T08:02:21Z http_pool_14 thread exit
+2026-07-20T08:02:21Z http_pool_2 thread exit
+2026-07-20T08:02:21Z http_pool_15 thread exit
+2026-07-20T08:02:21Z http_pool_8 thread exit
+2026-07-20T08:02:21Z http_pool_6 thread exit
+2026-07-20T08:02:21Z http_pool_3 thread exit
+2026-07-20T08:02:21Z http_pool_11 thread exit
+2026-07-20T08:02:21Z http_pool_0 thread exit
+2026-07-20T08:02:21Z Shutdown in progress...
+2026-07-20T08:02:21Z http_pool_1 thread exit
+2026-07-20T08:02:21Z addcon thread exit
+2026-07-20T08:02:21Z opencon thread exit
+2026-07-20T08:02:21Z net thread exit
+2026-07-20T08:02:21Z [bitcoin-lab-receiver] Releasing wallet bitcoin-lab-receiver..
+2026-07-20T08:02:21Z [bitcoin-lab-miner] Releasing wallet bitcoin-lab-miner..
+2026-07-20T08:02:21Z msghand thread exit
+2026-07-20T08:02:21Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat started
+2026-07-20T08:02:21Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat completed (0.00s)
+2026-07-20T08:02:21Z scheduler thread exit
+2026-07-20T08:02:21Z Writing 0 mempool transactions to file...
+2026-07-20T08:02:21Z Writing 0 unbroadcast transactions to file.
+2026-07-20T08:02:21Z Dumped mempool: 0.000s to copy, 0.001s to dump, 27 bytes dumped to file
+2026-07-20T08:02:21Z Shutdown done
+
+
+
+
+
+2026-07-26T00:20:41Z Bitcoin Core version v31.1.0 (release build)
+2026-07-26T00:20:41Z parameter interaction: -listen=0 -> setting -natpmp=0
+2026-07-26T00:20:41Z parameter interaction: -listen=0 -> setting -discover=0
+2026-07-26T00:20:41Z parameter interaction: -listen=0 -> setting -listenonion=0
+2026-07-26T00:20:41Z parameter interaction: -listen=0 -> setting -i2pacceptincoming=0
+2026-07-26T00:20:41Z Log output may contain privacy-sensitive information. Be cautious when sharing logs.
+2026-07-26T00:20:41Z Using the 'x86_shani(1way;2way)' SHA256 implementation
+2026-07-26T00:20:41Z Using RdSeed as an additional entropy source
+2026-07-26T00:20:41Z Using RdRand as an additional entropy source
+2026-07-26T00:20:41Z Default data directory /home/e/.bitcoin
+2026-07-26T00:20:41Z Using data directory /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest
+2026-07-26T00:20:41Z Config file: /home/e/桌面/main/Tasks/Task1/.regtest-node/bitcoin.conf (not found, skipping)
+2026-07-26T00:20:41Z Command-line arg: daemonwait=""
+2026-07-26T00:20:41Z Command-line arg: datadir="/home/e/桌面/main/Tasks/Task1/.regtest-node"
+2026-07-26T00:20:41Z Command-line arg: dbcache="64"
+2026-07-26T00:20:41Z Command-line arg: listen="0"
+2026-07-26T00:20:41Z Command-line arg: maxmempool="20"
+2026-07-26T00:20:41Z Command-line arg: regtest=""
+2026-07-26T00:20:41Z Command-line arg: server="1"
+2026-07-26T00:20:41Z Using at most 125 automatic connections (1024 file descriptors available)
+2026-07-26T00:20:41Z scheduler thread start
+2026-07-26T00:20:41Z Binding RPC on address ::1 port 18443
+2026-07-26T00:20:41Z Binding RPC on address 127.0.0.1 port 18443
+2026-07-26T00:20:41Z Generated RPC authentication cookie /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/.cookie
+2026-07-26T00:20:41Z Permissions used for cookie: rw-------
+2026-07-26T00:20:41Z Using random cookie authentication.
+2026-07-26T00:20:41Z Starting HTTP server with 16 worker threads
+2026-07-26T00:20:41Z http_pool_0 thread start
+2026-07-26T00:20:41Z http_pool_1 thread start
+2026-07-26T00:20:41Z http_pool_2 thread start
+2026-07-26T00:20:41Z http_pool_9 thread start
+2026-07-26T00:20:41Z http_pool_10 thread start
+2026-07-26T00:20:41Z http_pool_11 thread start
+2026-07-26T00:20:41Z http_pool_4 thread start
+2026-07-26T00:20:41Z http_pool_12 thread start
+2026-07-26T00:20:41Z http_pool_14 thread start
+2026-07-26T00:20:41Z http_pool_5 thread start
+2026-07-26T00:20:41Z http_pool_6 thread start
+2026-07-26T00:20:41Z http_pool_7 thread start
+2026-07-26T00:20:41Z http_pool_8 thread start
+2026-07-26T00:20:41Z http_pool_13 thread start
+2026-07-26T00:20:41Z http_pool_3 thread start
+2026-07-26T00:20:41Z http_pool_15 thread start
+2026-07-26T00:20:41Z Using wallet directory /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/wallets
+2026-07-26T00:20:41Z Using SQLite Version 3.50.4
+2026-07-26T00:20:41Z init message: Verifying wallet(s)…
+2026-07-26T00:20:41Z Using /16 prefix for IP bucketing
+2026-07-26T00:20:41Z init message: Loading P2P addresses…
+2026-07-26T00:20:41Z Loaded 0 addresses from peers.dat  0ms
+2026-07-26T00:20:41Z init message: Loading banlist…
+2026-07-26T00:20:41Z SetNetworkActive: true
+2026-07-26T00:20:41Z [warning] Fee estimation file /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/fee_estimates.dat too old (age=136 > 60 hours) and will not be used to avoid serving stale estimates.
+2026-07-26T00:20:41Z Cache configuration:
+2026-07-26T00:20:41Z * Using 2.0 MiB for block index database
+2026-07-26T00:20:41Z * Using 8.0 MiB for chain state database
+2026-07-26T00:20:41Z * Using 54.0 MiB for in-memory UTXO set (plus up to 19.1 MiB of unused mempool space)
+2026-07-26T00:20:41Z Script verification uses 7 additional threads
+2026-07-26T00:20:41Z Using obfuscation key for blocksdir *.dat files (/home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks): '636479af9dff449c'
+2026-07-26T00:20:41Z Opening LevelDB in /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks/index
+2026-07-26T00:20:41Z Opened LevelDB successfully
+2026-07-26T00:20:41Z Using obfuscation key for /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/blocks/index: 0000000000000000
+2026-07-26T00:20:41Z Using 16 MiB out of 16 MiB requested for signature cache, able to store 524288 elements
+2026-07-26T00:20:41Z Using 16 MiB out of 16 MiB requested for script execution cache, able to store 524288 elements
+2026-07-26T00:20:41Z init message: Loading block index…
+2026-07-26T00:20:41Z Validating signatures for all blocks.
+2026-07-26T00:20:41Z Setting nMinimumChainWork=0000000000000000000000000000000000000000000000000000000000000000
+2026-07-26T00:20:41Z Loading block index db: last block file = 0
+2026-07-26T00:20:41Z Loading block index db: last block file info: CBlockFileInfo(blocks=103, size=26713, heights=0...102, time=2011-02-02...2026-07-20)
+2026-07-26T00:20:41Z Checking all blk files are present...
+2026-07-26T00:20:41Z Initializing chainstate Chainstate [ibd] @ height -1 (null)
+2026-07-26T00:20:41Z Opening LevelDB in /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/chainstate
+2026-07-26T00:20:41Z Opened LevelDB successfully
+2026-07-26T00:20:41Z Using obfuscation key for /home/e/桌面/main/Tasks/Task1/.regtest-node/regtest/chainstate: dec19281b23d4374
+2026-07-26T00:20:41Z Loaded best chain: hashBestChain=3e5b73f837338960cc3523cea5a9bb010faffd8622c00ab936c164a56f13740e height=102 date=2026-07-20T08:02:10Z progress=0.174875
+2026-07-26T00:20:41Z init message: Verifying blocks…
+2026-07-26T00:20:41Z Verifying last 6 blocks at level 3
+2026-07-26T00:20:41Z Verification progress: 0%
+2026-07-26T00:20:41Z Verification progress: 16%
+2026-07-26T00:20:41Z Verification progress: 33%
+2026-07-26T00:20:41Z Verification progress: 50%
+2026-07-26T00:20:41Z Verification progress: 66%
+2026-07-26T00:20:41Z Verification progress: 83%
+2026-07-26T00:20:41Z Verification progress: 99%
+2026-07-26T00:20:41Z Verification: No coin database inconsistencies in last 6 blocks (7 transactions)
+2026-07-26T00:20:41Z Block index and chainstate loaded
+2026-07-26T00:20:41Z Setting NODE_NETWORK in non-prune mode
+2026-07-26T00:20:41Z block tree size = 103
+2026-07-26T00:20:41Z nBestHeight = 102
+2026-07-26T00:20:41Z initload thread start
+2026-07-26T00:20:41Z Loaded 0 addresses from "anchors.dat"
+2026-07-26T00:20:41Z 0 block-relay-only anchors will be tried for connections.
+2026-07-26T00:20:41Z init message: Starting network threads…
+2026-07-26T00:20:41Z Loading 0 mempool transactions from file...
+2026-07-26T00:20:41Z Imported mempool transactions from file: 0 succeeded, 0 failed, 0 expired, 0 already there, 0 waiting for initial broadcast
+2026-07-26T00:20:41Z initload thread exit
+2026-07-26T00:20:41Z net thread start
+2026-07-26T00:20:41Z dnsseed thread start
+2026-07-26T00:20:41Z Loading addresses from DNS seed dummySeed.invalid.
+2026-07-26T00:20:41Z addcon thread start
+2026-07-26T00:20:41Z init message: Done loading
+2026-07-26T00:20:41Z opencon thread start
+2026-07-26T00:20:41Z msghand thread start
+2026-07-26T00:20:41Z 0 addresses found from DNS seeds
+2026-07-26T00:20:41Z dnsseed thread exit
+2026-07-26T00:21:05Z init message: Loading wallet…
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Last client version = 310100
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Descriptors: 8, Descriptor Keys: 1 plaintext, 0 encrypted, 1 total.
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = b0381ed02fc33c87d3ef0a22de5a90da49bcec331f6f51a18970c1a281221984, type = legacy, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = 10b59fff3a0d05e3cd9b0dfc7b88871a0fc11df5315835ef5e66facf10d24087, type = p2sh-segwit, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = fc1456d98c98eb1ad6546189e695147b364a6d47bf914ced59b4681954460bd1, type = bech32, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = e6886e40eb9d877940fed64be7ad03528b059f9a02410d16c46a8559c0d9ce0c, type = bech32m, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = c94b772642125108201cd85f453c0f7c234febbac2fd4d5ea8d34b0e68105354, type = legacy, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = 0846119ba5c13333db3d110572133a05dffee59cd21cd753faec8f3ea3e450af, type = p2sh-segwit, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = 5e01d2ad5a0cf2b3d9436622b48afbdf8b3063b0b4f8c46a0f75cf8c2e4b4911, type = bech32, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Setting spkMan to active: id = d1836df1cf91897a0f12ff7510d3f942a84d0096752d8bf7a7050f4271a67bc7, type = bech32m, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-miner] Wallet completed loading in             230ms
+2026-07-26T00:21:05Z [bitcoin-lab-miner] setKeyPool.size() = 8000
+2026-07-26T00:21:05Z [bitcoin-lab-miner] mapWallet.size() = 103
+2026-07-26T00:21:05Z [bitcoin-lab-miner] m_address_book.size() = 1
+2026-07-26T00:21:05Z init message: Loading wallet…
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Last client version = 310100
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Descriptors: 8, Descriptor Keys: 1 plaintext, 0 encrypted, 1 total.
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 17789edf19411548755885594d1b463b544ef9d5f67db556b1b4fde5cb5fdea9, type = legacy, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 352411d0cb5cb5b4f639e317c8522cc31e2185a281309371148c6600fdd118b6, type = p2sh-segwit, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 2df30f127970d1073ca6fe7e4536e9da1892aa2d2d72b23e3d7146289f6a64ca, type = bech32, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 3861667ac97a0ecaea5a36bf9fc5ab0d6fff2f251444865a16764bf20e639054, type = bech32m, internal = false
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 949ee3ce2cd9d03d11c86af534753ec89fdd28bee7c8d4b4542cf47eb9e80294, type = legacy, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 4ee4faf4b811c4cdd771b5c4af3b5d54cb7d757ed00090aeef713bcfc060291d, type = p2sh-segwit, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = ceea940de202f2c4a84e13564981fd6d44c0705585f0150af5126160c80e2758, type = bech32, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Setting spkMan to active: id = 516a838f3c04621dfbc018b73b218fd5b367bae205e1456e4ec1edf1c9f75864, type = bech32m, internal = true
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] Wallet completed loading in             228ms
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] setKeyPool.size() = 8000
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] mapWallet.size() = 1
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] m_address_book.size() = 1
+2026-07-26T00:21:05Z [bitcoin-lab-miner] AddToWallet 3ed9ffecae3ab7fa90437a74bad4ddb500b53031380a88a05260166a7866ecc0  new InMempool
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] AddToWallet 3ed9ffecae3ab7fa90437a74bad4ddb500b53031380a88a05260166a7866ecc0  new InMempool
+2026-07-26T00:21:05Z CreateNewBlock(): block weight: 1449 txs: 1 fees: 1000 sigops 401
+2026-07-26T00:21:05Z Enabling script verification at block #103 (fbe88056a216fa32a0cba4cb72530263553a4bb1a1d83f6776384a0856cc75cc): assumevalid=0 (always verify).
+2026-07-26T00:21:05Z Leaving InitialBlockDownload (latching to false)
+2026-07-26T00:21:05Z UpdateTip: new best=18a6dcfe04b0f6b5e852c4956248bce0295e51588ab66b32828b50753d452411 height=103 version=0x20000000 log2_work=7.700440 tx=106 date='2026-07-26T00:21:05Z' progress=1.000000 cache=0.3MiB(4txo)
+2026-07-26T00:21:05Z [bitcoin-lab-miner] AddToWallet 5a2333ee05a57738d27cacf0de87492e03f91b8f4bc052d070a2f24c0558f16b  new Confirmed (block=18a6dcfe04b0f6b5e852c4956248bce0295e51588ab66b32828b50753d452411, height=103, index=0)
+2026-07-26T00:21:05Z [bitcoin-lab-miner] AddToWallet 3ed9ffecae3ab7fa90437a74bad4ddb500b53031380a88a05260166a7866ecc0  update Confirmed (block=18a6dcfe04b0f6b5e852c4956248bce0295e51588ab66b32828b50753d452411, height=103, index=1)
+2026-07-26T00:21:05Z [bitcoin-lab-receiver] AddToWallet 3ed9ffecae3ab7fa90437a74bad4ddb500b53031380a88a05260166a7866ecc0  update Confirmed (block=18a6dcfe04b0f6b5e852c4956248bce0295e51588ab66b32828b50753d452411, height=103, index=1)
+2026-07-26T00:21:42Z Adding fixed seeds as 60 seconds have passed and addrman is empty for at least one reachable network
+2026-07-26T00:21:42Z Added 0 fixed seeds from reachable networks.
+2026-07-26T00:33:31Z [bitcoin-lab-miner] AddToWallet dfc18c96301aa8d00c5c2e7c3aae2d855d048c99a7baf8ffa9f8c3b4f81ee698  new InMempool
+2026-07-26T00:33:31Z [bitcoin-lab-receiver] AddToWallet dfc18c96301aa8d00c5c2e7c3aae2d855d048c99a7baf8ffa9f8c3b4f81ee698  new InMempool
+2026-07-26T00:33:31Z CreateNewBlock(): block weight: 1448 txs: 1 fees: 1000 sigops 401
+2026-07-26T00:33:31Z UpdateTip: new best=70f1cadbea073f96e445a1b1b56245ad3a7841a5cee8c8c18b10e05a76e6d461 height=104 version=0x20000000 log2_work=7.714246 tx=108 date='2026-07-26T00:33:31Z' progress=1.000000 cache=0.3MiB(8txo)
+2026-07-26T00:33:31Z [bitcoin-lab-miner] AddToWallet 6c5bf36b425f7813935401d877f6e2917b2f85bfc61e11ffdf41a89ca8d4e4e1  new Confirmed (block=70f1cadbea073f96e445a1b1b56245ad3a7841a5cee8c8c18b10e05a76e6d461, height=104, index=0)
+2026-07-26T00:33:31Z [bitcoin-lab-miner] AddToWallet dfc18c96301aa8d00c5c2e7c3aae2d855d048c99a7baf8ffa9f8c3b4f81ee698  update Confirmed (block=70f1cadbea073f96e445a1b1b56245ad3a7841a5cee8c8c18b10e05a76e6d461, height=104, index=1)
+2026-07-26T00:33:31Z [bitcoin-lab-receiver] AddToWallet dfc18c96301aa8d00c5c2e7c3aae2d855d048c99a7baf8ffa9f8c3b4f81ee698  update Confirmed (block=70f1cadbea073f96e445a1b1b56245ad3a7841a5cee8c8c18b10e05a76e6d461, height=104, index=1)
+2026-07-26T00:34:09Z http_pool_2 thread exit
+2026-07-26T00:34:09Z http_pool_10 thread exit
+2026-07-26T00:34:09Z http_pool_7 thread exit
+2026-07-26T00:34:09Z http_pool_12 thread exit
+2026-07-26T00:34:09Z http_pool_6 thread exit
+2026-07-26T00:34:09Z http_pool_8 thread exit
+2026-07-26T00:34:09Z http_pool_14 thread exit
+2026-07-26T00:34:09Z http_pool_4 thread exit
+2026-07-26T00:34:09Z http_pool_0 thread exit
+2026-07-26T00:34:09Z http_pool_1 thread exit
+2026-07-26T00:34:09Z http_pool_3 thread exit
+2026-07-26T00:34:09Z http_pool_13 thread exit
+2026-07-26T00:34:09Z opencon thread exit
+2026-07-26T00:34:09Z Shutdown in progress...
+2026-07-26T00:34:09Z addcon thread exit
+2026-07-26T00:34:09Z http_pool_15 thread exit
+2026-07-26T00:34:09Z http_pool_5 thread exit
+2026-07-26T00:34:09Z http_pool_9 thread exit
+2026-07-26T00:34:09Z net thread exit
+2026-07-26T00:34:09Z http_pool_11 thread exit
+2026-07-26T00:34:09Z [bitcoin-lab-receiver] Releasing wallet bitcoin-lab-receiver..
+2026-07-26T00:34:09Z [bitcoin-lab-miner] Releasing wallet bitcoin-lab-miner..
+2026-07-26T00:34:09Z msghand thread exit
+2026-07-26T00:34:09Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat started
+2026-07-26T00:34:09Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat completed (0.00s)
+2026-07-26T00:34:09Z scheduler thread exit
+2026-07-26T00:34:09Z Writing 0 mempool transactions to file...
+2026-07-26T00:34:09Z Writing 0 unbroadcast transactions to file.
+2026-07-26T00:34:09Z Dumped mempool: 0.000s to copy, 0.000s to dump, 27 bytes dumped to file
+2026-07-26T00:34:09Z Shutdown done

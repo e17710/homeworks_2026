@@ -1,0 +1,9 @@
+The implementation is written for this project from the public algorithm
+specifications. Test-vector provenance is documented in the test source.
+
+Specifications used:
+- FIPS 197: Advanced Encryption Standard (AES)
+- GB/T 32907-2016 / GM/T 0002: SM4 block cipher
+- GIFT: A Small Present (CHES 2017), GIFT-128 specification
+- TWINE: A Lightweight Block Cipher for Multiple Platforms (SAC 2012)
+- NIST SP 800-38A, SP 800-38D, SP 800-38E

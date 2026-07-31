@@ -1,0 +1,1 @@
+/usr/bin/cc -g -fsanitize=address,undefined CMakeFiles/crypto_bench.dir/apps/crypto_bench.c.o -o crypto_bench  libsymcrypto.a 

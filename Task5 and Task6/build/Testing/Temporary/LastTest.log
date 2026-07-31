@@ -1,0 +1,52 @@
+Start testing: Jul 24 16:56 CST
+----------------------------------------------------------
+1/1 Testing: packed_fhe_convolution
+1/1 Test: packed_fhe_convolution
+Command: "/home/e/桌面/main/Tasks/Task5 and Task6/build/fhe_conv"
+Directory: /home/e/桌面/main/Tasks/Task5 and Task6/build
+"packed_fhe_convolution" start time: Jul 24 16:56 CST
+Output:
+----------------------------------------------------------
+Microsoft SEAL BFV packed convolution
+poly_modulus_degree: 4096
+plain_modulus:       1032193
+batch slots:         4096
+
+Input (4x4):
+  [  1,   2,   3,   4 ]
+  [  5,   6,   7,   8 ]
+  [  9,  10,  11,  12 ]
+  [ 13,  14,  15,  16 ]
+Kernel (3x3):
+  [  1,  -2,   3 ]
+  [ -1,   2,  -3 ]
+  [  2,   1,  -1 ]
+Clear result:
+  [  9,  11 ]
+  [ 17,  19 ]
+Direct encrypted result:
+  [  9,  11 ]
+  [ 17,  19 ]
+BSGS encrypted result:
+  [  9,  11 ]
+  [ 17,  19 ]
+
+Rotation count
+  direct: 8
+  BSGS:   4
+  lower bound for 9 non-zero offsets: ceil(log2(9)) = 4
+
+Remaining noise budget
+  direct: 17 bits
+  BSGS:   17 bits
+
+PASS: exact results, boundary masks, and rotation counts verified.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"packed_fhe_convolution" end time: Jul 24 16:56 CST
+"packed_fhe_convolution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 24 16:56 CST

@@ -1,0 +1,8 @@
+# PyPI's default Linux PyTorch wheel pulls CUDA/NVIDIA runtime packages. Pin the
+# CPU-only build explicitly because this project never uses a GPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+
+# Keep the scanner version fixed because garak report formats may change between
+# minor releases.
+garak==0.15.1

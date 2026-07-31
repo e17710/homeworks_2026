@@ -1,0 +1,19 @@
+Start testing: Jul 24 14:41 CST
+----------------------------------------------------------
+1/1 Testing: symcrypto_all
+1/1 Test: symcrypto_all
+Command: "/home/e/桌面/main/Tasks/Task3/build-asan/test_symcrypto"
+Directory: /home/e/桌面/main/Tasks/Task3/build-asan
+"symcrypto_all" start time: Jul 24 14:41 CST
+Output:
+----------------------------------------------------------
+all tests passed
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"symcrypto_all" end time: Jul 24 14:41 CST
+"symcrypto_all" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 24 14:41 CST
